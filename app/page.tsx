@@ -108,7 +108,6 @@ export default async function OrderPage({ searchParams }: PageProps<'/'>) {
 
         <Positions items={positions.map((item) => ({ ...item, price: formatMoney(item.unitPriceKopecks), sum: formatMoney(item.lineTotalKopecks) }))} matchedCount={matchedCount} />
       </main>
-      <footer className="page-width footer"><span>Кабинет покупателя</span><span>Учебные данные</span></footer>
     </>
   );
 }
