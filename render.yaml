@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: buyer-order-portal
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NEXT_TELEMETRY_DISABLED
+        value: '1'
